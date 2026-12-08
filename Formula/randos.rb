@@ -8,15 +8,15 @@ class Randos < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wasichu/randos/releases/download/v0.11.3/randos-0.11.3-macos-arm64.tar.gz"
-      sha256 "cbecdfae0716559a5da5bee0ef3c3026bc8286464d986ceca9afb1ce43eb2f47"
+      url "https://github.com/wasichu/randos/releases/download/v0.11.4/randos-0.11.4-macos-arm64.tar.gz"
+      sha256 "9134e8552b3ddb669ca64389f4ae1a255c29b8bc48faa657c7addce890f62d88"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/wasichu/randos/releases/download/v0.11.3/randos-0.11.3-linux-x86_64.tar.gz"
-      sha256 "d0ec8ac6fe12ce6508184a5ff7f2a63d9a5a62bb705db0c1a8a88da509d3ce99"
+      url "https://github.com/wasichu/randos/releases/download/v0.11.4/randos-0.11.4-linux-x86_64.tar.gz"
+      sha256 "42302fed2b45d7b028a2c2030cca5355437fa201816c9f870ef5ad1e3ffa29b4"
     end
 
     # What the release links (checked on the CI build, Ubuntu 24.04, so
